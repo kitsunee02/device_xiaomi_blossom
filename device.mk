@@ -384,9 +384,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/blossom/proprietary/vendor/firmware/novatek_ts_truly_fw.bin:recovery/root/vendor/firmware/novatek_ts_truly_fw.bin \
     vendor/xiaomi/blossom/proprietary/vendor/firmware/novatek_ts_truly_mp.bin:recovery/root/vendor/firmware/novatek_ts_truly_mp.bin
 
-# FM Radio
-PRODUCT_PACKAGES += \
-    RevampedFMRadio
+DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay-bliss
 
 # HIDL
 PRODUCT_PACKAGES += \
