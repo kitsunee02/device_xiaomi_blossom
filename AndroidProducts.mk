@@ -5,9 +5,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/afterlife_blossom.mk
+    $(LOCAL_DIR)/bliss_blossom.mk
 
 COMMON_LUNCH_CHOICES := \
-    afterlife_blossom-user \
-    afterlife_blossom-userdebug \
-    afterlife_blossom-eng
+    bliss_blossom-user \
+    bliss_blossom-userdebug \
+    bliss_blossom-eng
