@@ -26,8 +26,10 @@ PRODUCT_BRAND := Redmi
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
+
 # Blissify
 BLISS_BUILD_VARIANT := vanilla
+TARGET_EXCLUDES_AUDIOFX := true
 
 -include vendor/lineage-priv/keys/keys.mk
 
