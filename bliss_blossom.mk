@@ -35,3 +35,6 @@ TARGET_EXCLUDES_AUDIOFX := true
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=Xiaomi/blossom/blossom:14/AP2A.240905.003/eng.fiyuu:userdebug/release-keys
+
+PRODUCT_PACKAGES += \
+    ViaBrowser
