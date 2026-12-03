@@ -36,7 +36,6 @@ WITH_GMS := false
 PRODUCT_BUILD_PROP_OVERRIDES += \
       BuildFingerprint=Xiaomi/blossom/blossom:14/AP1A.240505.005/eng.fiyuu.2026:userdebug/release-keys
 
-PRODUCT_PACKAGES += \
-    ViaBrowser
+PRODUCT_PACKAGES += Cromite
 
 
