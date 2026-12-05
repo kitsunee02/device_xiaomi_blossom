@@ -288,6 +288,8 @@ PRODUCT_PACKAGES += \
 # Power
 PRODUCT_PACKAGES += \
     android.hardware.power-service.blossom-libperfmgr \
+    android.hardware.power-service-mediatek:32 \
+    android.hardware.power-V1-ndk.vendor \
     android.hardware.power@1.0.vendor \
     android.hardware.power@1.1.vendor \
     android.hardware.power@1.2.vendor \
@@ -436,7 +438,8 @@ PRODUCT_PACKAGES += \
     android.frameworks.sensorservice@1.0 \
     android.hardware.sensors@1.0.vendor \
     android.hardware.sensors@2.0.vendor \
-    libsensorndkbridge
+    libsensorndkbridge \
+    libsensorndkbridge-hidl
 
 # GNSS
 PRODUCT_PACKAGES += \
