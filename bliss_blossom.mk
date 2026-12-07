@@ -34,7 +34,15 @@ TARGET_EXCLUDES_AUDIOFX := true
 -include vendor/lineage-priv/keys/keys.mk
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
+    BuildDesc="blossom-userdebug 14 AP2A.240905.003 202611 release-keys" \
     BuildFingerprint=Xiaomi/blossom/blossom:14/AP2A.240905.003/eng.fiyuu:userdebug/release-keys
 
-PRODUCT_PACKAGES += \
-    ViaBrowser
+# Browser: Cromite, when the ROM tree ships a Cromite module (vendor/cromite_browser)
+ifneq ($(wildcard vendor/cromite_browser/Android.bp),)
+PRODUCT_PACKAGES += Cromite
+else
+PRODUCT_PACKAGES += ViaBrowser
+endif
+
+# Maintainer
+MAINTAINER := fiyuu | フィユー
