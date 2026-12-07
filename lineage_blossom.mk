@@ -26,3 +26,11 @@ PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_BRAND := Redmi
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
+
+# Browser: Cromite, when the ROM tree ships a Cromite module (vendor/cromite_browser)
+ifneq ($(wildcard vendor/cromite_browser/Android.bp),)
+PRODUCT_PACKAGES += Cromite
+endif
+
+# Maintainer
+MAINTAINER := fiyuu | フィユー
