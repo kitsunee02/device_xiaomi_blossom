@@ -33,4 +33,13 @@ BLISS_BUILD_VARIANT := vanilla
 -include vendor/private/keys/keys.mk
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
+    BuildDesc="blossom-userdebug 15 AP4A.250205.002 202611 release-keys" \
     BuildFingerprint=Xiaomi/blossom/blossom:15/AP4A.250205.002/eng.fiyuu:userdebug/release-keys
+
+# Browser: Cromite, when the ROM tree ships a Cromite module (vendor/cromite_browser)
+ifneq ($(wildcard vendor/cromite_browser/Android.bp),)
+PRODUCT_PACKAGES += Cromite
+endif
+
+# Maintainer
+MAINTAINER := fiyuu | フィユー
