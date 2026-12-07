@@ -34,6 +34,7 @@ WITH_GMS := false
 -include vendor/lineage-priv/keys/keys.mk
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
+      BuildDesc="blossom-userdebug 14 AP1A.240505.005 202611 release-keys" \
       BuildFingerprint=Xiaomi/blossom/blossom:14/AP1A.240505.005/eng.fiyuu.2026:userdebug/release-keys
 
 PRODUCT_PACKAGES += Cromite
