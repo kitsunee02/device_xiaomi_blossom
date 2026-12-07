@@ -36,3 +36,8 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 
 # Maintainer
 MAINTAINER := fiyuu | フィユー
+
+# Browser: Cromite, when the ROM tree ships a Cromite module (vendor/cromite_browser)
+ifneq ($(wildcard vendor/cromite_browser/Android.bp),)
+PRODUCT_PACKAGES += Cromite
+endif
