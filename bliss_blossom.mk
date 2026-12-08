@@ -37,8 +37,8 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="blossom-userdebug 14 AP2A.240905.003 202611 release-keys" \
     BuildFingerprint=Xiaomi/blossom/blossom:14/AP2A.240905.003/eng.fiyuu:userdebug/release-keys
 
-# Browser: Cromite, when the ROM tree ships a Cromite module (vendor/cromite_browser)
-ifneq ($(wildcard vendor/cromite_browser/Android.bp),)
+# Browser: Cromite, when the tree has it (packages/apps/Cromite from the CI manifest, or vendor/cromite_browser)
+ifneq ($(wildcard packages/apps/Cromite/Android.bp)$(wildcard vendor/cromite_browser/Android.bp),)
 PRODUCT_PACKAGES += Cromite
 else
 PRODUCT_PACKAGES += ViaBrowser
