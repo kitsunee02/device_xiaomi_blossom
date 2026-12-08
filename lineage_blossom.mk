@@ -27,8 +27,8 @@ PRODUCT_BRAND := Redmi
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
-# Browser: Cromite, when the ROM tree ships a Cromite module (vendor/cromite_browser)
-ifneq ($(wildcard vendor/cromite_browser/Android.bp),)
+# Browser: Cromite, when the tree has it (packages/apps/Cromite from the CI manifest, or vendor/cromite_browser)
+ifneq ($(wildcard packages/apps/Cromite/Android.bp)$(wildcard vendor/cromite_browser/Android.bp),)
 PRODUCT_PACKAGES += Cromite
 endif
 
