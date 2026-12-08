@@ -37,7 +37,7 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 # Maintainer
 MAINTAINER := fiyuu | フィユー
 TARGET_FACE_UNLOCK_SUPPORTED := false
-# Browser: Cromite, when the ROM tree ships a Cromite module (vendor/cromite_browser)
-ifneq ($(wildcard vendor/cromite_browser/Android.bp),)
+# Browser: Cromite, when the tree has it (packages/apps/Cromite from the CI manifest, or vendor/cromite_browser)
+ifneq ($(wildcard packages/apps/Cromite/Android.bp)$(wildcard vendor/cromite_browser/Android.bp),)
 PRODUCT_PACKAGES += Cromite
 endif
