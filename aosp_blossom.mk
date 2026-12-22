@@ -29,6 +29,8 @@ PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 VOID_MAINTAINER := kitsune | キツネ
 CUSTOM_BUILD_TYPE := UNOFFICIAL
 
+-include vendor/lineage-priv/keys/keys.mk
+
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="blossom-userdebug 13 TQ3A.230901.001.B1 release-keys" \
     BuildFingerprint=Xiaomi/blossom/blossom:13/TQ3A.230901.001.B1/eng.fiyuu:userdebug/release-keys
