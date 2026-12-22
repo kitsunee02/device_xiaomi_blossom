@@ -34,8 +34,11 @@ CHERISH_CHIPSET := B2 Lancer
 CHERISH_BATTERY := 10x50mAh
 CHERISH_DISPLAY := 720x1600
 
+PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
+    ro.cherish.maintainer=kitsune | キツネ
+
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="blossom-userdebug 13 TKQ1.220829.002  release-keys" \
+    BuildDesc="blossom-userdebug 13 TKQ1.220829.002 release-keys" \
     BuildFingerprint=Xiaomi/blossom/blossom:13/TKQ1.220829.002/eng.fiyuu:userdebug/release-keys
 
 
