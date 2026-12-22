@@ -5,9 +5,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/bliss_blossom.mk
+    $(LOCAL_DIR)/aosp_blossom.mk
 
 COMMON_LUNCH_CHOICES := \
-    bliss_blossom-user \
-    bliss_blossom-userdebug \
-    bliss_blossom-eng
+    aosp_blossom-user \
+    aosp_blossom-userdebug \
+    aosp_blossom-eng
