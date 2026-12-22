@@ -26,12 +26,6 @@ PRODUCT_BRAND := Redmi
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
-ifneq ($(wildcard packages/apps/Cromite/Android.bp)$(wildcard vendor/cromite_browser/Android.bp),)
-PRODUCT_PACKAGES += Cromite
-else
-PRODUCT_PACKAGES += ViaBrowser
-endif
-
 -include vendor/lineage-priv/keys/keys.mk
 
 VOID_MAINTAINER := kitsune | キツネ
