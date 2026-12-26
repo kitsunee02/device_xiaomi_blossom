@@ -30,16 +30,11 @@ PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 # Blissify
 BLISS_BUILD_VARIANT := vanilla
 
--include vendor/private/keys/keys.mk
+-include vendor/lineage-priv/keys/keys.mk
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="blossom-userdebug 15 AP4A.250205.002 202611 release-keys" \
     BuildFingerprint=Xiaomi/blossom/blossom:15/AP4A.250205.002/eng.fiyuu:userdebug/release-keys
-
-# Browser: Cromite, when the tree has it (packages/apps/Cromite from the CI manifest, or vendor/cromite_browser)
-ifneq ($(wildcard packages/apps/Cromite/Android.bp)$(wildcard vendor/cromite_browser/Android.bp),)
-PRODUCT_PACKAGES += Cromite
-endif
 
 # Maintainer
 MAINTAINER := fiyuu | フィユー
