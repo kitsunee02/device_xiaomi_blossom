@@ -30,8 +30,8 @@ PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 -include vendor/lineage-priv/keys/keys.mk
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="blossom-userdebug 15 BP1A.250605.005.D1 202612 release-keys" \
-    BuildFingerprint=Xiaomi/blossom/blossom:15/BP1A.250605.005.D1/eng.fiyuu:userdebug/release-keys
+    BuildDesc="blossom-userdebug 15 AP4A.250205.002.C1 202612 release-keys" \
+    BuildFingerprint=Xiaomi/blossom/blossom:15/AP4A.250205.002.C1/eng.fiyuu:userdebug/release-keys
 
 CLOVER_BUILDTYPE := UNOFFICIAL
 CLOVER_MAINTAINER := kitsune | キツネ
