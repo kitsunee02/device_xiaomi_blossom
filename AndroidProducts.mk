@@ -5,9 +5,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/clover_blossom.mk
+    $(LOCAL_DIR)/lmodroid_blossom.mk
 
 COMMON_LUNCH_CHOICES := \
-    clover_blossom-user \
-    clover_blossom-userdebug \
-    clover_blossom-eng
+    lmodroid_blossom-user \
+    lmodroid_blossom-userdebug \
+    lmodroid_blossom-eng
